@@ -24,3 +24,76 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+.influencer {
+  border: solid grey 2px;
+  padding: 10px;
+}
+.profile-container {
+  max-width: 600px;
+  background: #fff;
+  padding: 30px;
+  margin: 40px auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  font-family: "Inter", sans-serif;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-items: center;
+  align-items: center;
+}
+
+.avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+.profile-name-bar {
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  grid-template-rows: 0.2fr 1fr;
+  grid-row-gap: 5px;
+}
+.button-bar {
+  display: grid;
+  grid-template-columns: 50px 550px;
+}
+
+.filtering {
+  justify-self: end;
+}
+
+.profile-data {
+  position: absolute;
+  top: 300px;
+  width: 30px;
+  height: 30px;
+  background-color: blue;
+  border-radius: 50%;
+}
+
+.button-detail {
+  background: gray;
+}
+
+.favorites{
+  justify-self: end;
+  align-self: flex-start;
+}
+
+.button-like {
+  justify-self: end;
+}
+
+.profile-button-bar {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  grid-row-gap: 100px;
+}
+
+.options {
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr 1f;
+  grid-column-gap: 100px;
+}
